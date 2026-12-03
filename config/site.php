@@ -1,10 +1,13 @@
 <?php
+if (!defined("ORG_NAME")) {
+    define("ORG_NAME", "");
+}
+
 return [
-    "university_name" => "Horizon Valley University",
-    "university_short_name" => "HVU",
-    "app_name" => "Voice Desk",
+    "system_name" => "Complaint Management System",
+    "short_name" => "CMS",
     "motto" => "Speak up. We listen. We act.",
-    "contact_email" => "hello@hvu.example",
-    "contact_phone" => "+1 212-555-0142",
-    "contact_address" => "Student Services Centre, North Quad"
+    "contact_email" => "",
+    "contact_phone" => "",
+    "contact_address" => ""
 ];

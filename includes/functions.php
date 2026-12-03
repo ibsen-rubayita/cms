@@ -224,23 +224,23 @@ function iconSvg($name) {
 function sampleAnnouncements() {
     return [
         [
-            "title" => "The new learning commons is open",
-            "tag" => "Campus life",
-            "body" => "A brighter study space, group rooms and extended evening hours are now available in the North Quad.",
+            "title" => "A simpler way to follow up on concerns",
+            "tag" => "Service update",
+            "body" => "The complaint process keeps reports, replies and next steps together in one place.",
             "created_at" => "2026-10-28 09:00:00",
-            "author_name" => "HVU Communications"
+            "author_name" => "Communications Team"
         ],
         [
-            "title" => "Spring scholarship applications begin",
-            "tag" => "Admissions",
-            "body" => "Applications for the Horizon Scholars award are open through January 16. The student support office can help with the application.",
+            "title" => "How complaint updates work",
+            "tag" => "Helpful information",
+            "body" => "Sign in at any time to read responses and see the current status of a complaint.",
             "created_at" => "2026-10-16 10:30:00",
-            "author_name" => "Student Services"
+            "author_name" => "Support Team"
         ],
         [
-            "title" => "Student research teams earn regional honors",
-            "tag" => "Research",
-            "body" => "Three interdisciplinary teams were recognized for community-led projects in water quality, public health and accessible design.",
+            "title" => "Keeping reports private",
+            "tag" => "Privacy",
+            "body" => "You can choose to submit anonymously when you create a complaint.",
             "created_at" => "2026-10-04 14:15:00",
             "author_name" => "Office of Academic Affairs"
         ]

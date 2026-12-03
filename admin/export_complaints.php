@@ -56,7 +56,7 @@ try {
 }
 
 header("Content-Type: text/csv; charset=UTF-8");
-header("Content-Disposition: attachment; filename=hvu-complaints-" . date("Y-m-d") . ".csv");
+header("Content-Disposition: attachment; filename=cms-complaints-" . date("Y-m-d") . ".csv");
 header("X-Content-Type-Options: nosniff");
 
 $output = fopen("php://output", "w");

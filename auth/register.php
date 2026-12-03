@@ -72,8 +72,8 @@ include "../includes/header.php";
 <div class="container">
     <div class="auth-split">
         <div class="auth-side">
-            <?php echo iconSvg("voice"); ?>
-            <p class="eyebrow"><?php echo e($site["university_short_name"]); ?> VOICE DESK</p>
+            <img class="auth-logo" src="<?php echo BASE_URL; ?>/assets/img/logo-full.svg" alt="Complaint Management System logo">
+            <?php if (ORG_NAME != "") { ?><p class="eyebrow"><?php echo e(ORG_NAME); ?></p><?php } ?>
             <h2>Let us get you started</h2>
             <p>Create an account so you can send a complaint, keep track of it and read our replies in one place.</p>
         </div>

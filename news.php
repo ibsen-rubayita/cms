@@ -62,28 +62,28 @@ include "includes/header.php";
 <div class="container">
     <div class="page-top">
         <div>
-            <p class="eyebrow">Horizon Valley University</p>
+            <?php if (ORG_NAME != "") { ?><p class="eyebrow"><?php echo e(ORG_NAME); ?></p><?php } ?>
             <h1>News &amp; notices</h1>
-            <p>Updates from across the university community.</p>
+            <p>Updates from your organization.</p>
         </div>
     </div>
 
     <?php showErrors($errors); ?>
     <?php if ($showSampleNews && count($errors) == 0) { ?>
-        <p class="sample-note">Sample stories are shown until HVU publishes announcements.</p>
+        <p class="sample-note">Sample announcements are shown until your organization publishes updates.</p>
     <?php } ?>
 
     <?php if (count($stories) == 0) { ?>
         <div class="card empty">
             <h2>No announcements yet</h2>
-            <p class="muted">Please check back for updates from the university.</p>
+            <p class="muted">Please check back for updates from your organization.</p>
         </div>
     <?php } else { ?>
         <div class="news-grid">
             <?php foreach ($stories as $story) { ?>
                 <article class="card news-card">
                     <div class="news-meta">
-                        <span class="badge"><?php echo e($story["tag"] != "" ? $story["tag"] : "University news"); ?></span>
+                        <span class="badge"><?php echo e($story["tag"] != "" ? $story["tag"] : "Notice"); ?></span>
                         <time datetime="<?php echo e(date("Y-m-d", strtotime($story["created_at"]))); ?>"><?php echo e(niceDate($story["created_at"])); ?></time>
                     </div>
                     <h2><?php echo e($story["title"]); ?></h2>

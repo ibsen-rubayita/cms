@@ -1,4 +1,4 @@
--- HVU Voice Desk database schema
+-- Complaint Management System database schema
 -- Import this file into an EMPTY database (phpMyAdmin > select database > Import).
 -- Warning: it drops and recreates all six tables, so existing data is replaced.
 
@@ -79,11 +79,11 @@ CREATE TABLE login_attempts (
 ) ENGINE=InnoDB;
 
 INSERT INTO categories (name, description) VALUES
-    ('Academic Matters', 'Lectures, exams, grading, course content'),
+    ('Service Delivery', 'Lectures, exams, grading, course content'),
     ('Fees and Payments', 'Tuition, receipts, billing errors'),
     ('Staff Conduct', 'Behaviour of lecturers or administrative staff'),
-    ('Facilities and Hostel', 'Classrooms, labs, library, hostel, water, electricity'),
-    ('Student Services', 'Registration, admissions, student records'),
+    ('Facilities and Workplace', 'Classrooms, labs, library, hostel, water, electricity'),
+    ('Administration', 'Registration, admissions, student records'),
     ('Other', 'Anything that does not fit the categories above');
 
 -- Pre-created admin account. Email: admin@cms.com   Password: Admin@123

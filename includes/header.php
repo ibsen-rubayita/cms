@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . "/init.php";
 if (!isset($pageTitle)) {
-    $pageTitle = $site["app_name"];
+    $pageTitle = $site["system_name"];
 }
 $current = basename($_SERVER["PHP_SELF"]);
 $loggedIn = isset($_SESSION["user_id"]);
@@ -17,7 +17,10 @@ function navClass($files, $current) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title><?php echo e($pageTitle); ?> | <?php echo e($site["university_short_name"] . " " . $site["app_name"]); ?></title>
+    <title><?php echo e($pageTitle); ?> | <?php echo e($site["system_name"]); ?></title>
+    <link rel="icon" href="<?php echo BASE_URL; ?>/assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="<?php echo BASE_URL; ?>/assets/img/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="<?php echo BASE_URL; ?>/assets/img/apple-touch-icon.png">
     <link rel="stylesheet" href="<?php echo BASE_URL; ?>/assets/css/style.css">
 </head>
 <body>
@@ -25,10 +28,10 @@ function navClass($files, $current) {
 <header class="site-header">
     <div class="container nav-inner">
         <a class="brand" href="<?php echo BASE_URL; ?>/index.php">
-            <span class="brand-emblem"><?php echo iconSvg("voice"); ?></span>
+            <img class="brand-logo" src="<?php echo BASE_URL; ?>/assets/img/logo-icon.svg" alt="Complaint Management System logo">
             <span>
-                <span class="brand-name"><?php echo e($site["app_name"]); ?></span>
-                <span class="brand-meta"><?php echo e($site["university_short_name"]); ?> | <?php echo e($site["university_name"]); ?></span>
+                <span class="brand-name"><?php echo e($site["system_name"]); ?></span>
+                <?php if (ORG_NAME != "") { ?><span class="brand-meta"><?php echo e(ORG_NAME); ?></span><?php } ?>
             </span>
         </a>
 

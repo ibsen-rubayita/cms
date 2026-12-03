@@ -4,10 +4,9 @@
     <div class="container footer-inner">
         <div>
             <div class="footer-brand">
-                <span class="brand-emblem"><?php echo iconSvg("voice"); ?></span>
-                <strong><?php echo e($site["app_name"]); ?></strong>
+                <img class="footer-logo" src="<?php echo BASE_URL; ?>/assets/img/logo-full.svg" alt="Complaint Management System logo">
             </div>
-            <p><?php echo e($site["university_name"]); ?></p>
+            <?php if (ORG_NAME != "") { ?><p><?php echo e(ORG_NAME); ?></p><?php } ?>
             <p><?php echo e($site["motto"]); ?></p>
         </div>
         <div class="footer-links">

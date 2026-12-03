@@ -142,7 +142,7 @@ include "../includes/header.php";
     <div class="page-top">
         <div>
             <h1>Announcements</h1>
-            <p class="muted">Create and manage university news and notices.</p>
+            <p class="muted">Create and manage organization news and notices.</p>
         </div>
     </div>
 

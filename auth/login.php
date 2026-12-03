@@ -100,8 +100,8 @@ include "../includes/header.php";
 <div class="container">
     <div class="auth-split">
         <div class="auth-side">
-            <?php echo iconSvg("voice"); ?>
-            <p class="eyebrow"><?php echo e($site["university_short_name"]); ?> VOICE DESK</p>
+            <img class="auth-logo" src="<?php echo BASE_URL; ?>/assets/img/logo-full.svg" alt="Complaint Management System logo">
+            <?php if (ORG_NAME != "") { ?><p class="eyebrow"><?php echo e(ORG_NAME); ?></p><?php } ?>
             <h2>Welcome back</h2>
             <p>Log in to share a concern or to see how one you already sent is getting on.</p>
         </div>

@@ -1,10 +1,10 @@
-# HVU Voice Desk
+# Complaint Management System
 
-A PHP and MySQL website for Horizon Valley University. The public site introduces HVU, shares news and admissions information, and connects students to Voice Desk for complaints and feedback. Names, motto and contact details are configured in `config/site.php`.
+A PHP and MySQL website for schools, companies and offices to receive complaints, coordinate follow-up and share updates. Configure the system name and optional organization name in `config/site.php`.
 
 ## Features
 
-- Responsive university homepage with faculties, campus facilities, announcements, FAQ and contact information.
+- Responsive homepage with complaint workflow, announcements, FAQ and organization contact details.
 - Account registration, login, profile editing and password changes.
 - Five failed login attempts trigger a 15-minute lockout. Authenticated sessions expire after 30 minutes of inactivity.
 - CSRF protection on POST forms and POST-only logout.
@@ -32,12 +32,12 @@ Demo complainant accounts (all use `Demo@123`):
 
 | Name | Email |
 |---|---|
-| Maya Chen | `maya.chen.demo@hvu.example` |
-| Jordan Rivera | `jordan.rivera.demo@hvu.example` |
-| Samira Okafor | `samira.okafor.demo@hvu.example` |
-| Leo Martinez | `leo.martinez.demo@hvu.example` |
-| Amara Mensah | `amara.mensah.demo@hvu.example` |
-| Ethan Brooks | `ethan.brooks.demo@hvu.example` |
+| Maya Chen | `maya.chen.demo@example.com` |
+| Jordan Rivera | `jordan.rivera.demo@example.com` |
+| Samira Okafor | `samira.okafor.demo@example.com` |
+| Leo Martinez | `leo.martinez.demo@example.com` |
+| Amara Mensah | `amara.mensah.demo@example.com` |
+| Ethan Brooks | `ethan.brooks.demo@example.com` |
 
 ## Local Setup (XAMPP)
 
@@ -47,8 +47,8 @@ Demo complainant accounts (all use `Demo@123`):
 4. Import `database/cms.sql` first. It drops and recreates the application tables; use only a new or empty database.
 5. Import `database/demo_data.sql` to add six demo accounts and 25 sample complaints with replies and ratings. This seed can be rerun; it replaces only complaints whose references begin with `CMP-DEMO-`.
 6. Confirm `config/connection.php` uses the XAMPP defaults: host `localhost`, database `cms`, user `root`, and an empty password.
-7. Check `config/site.php` and replace its sample contact details if needed.
-8. Ensure Apache can create/write `C:\xampp\cms_private_uploads`. Complaint attachments are stored there, outside `htdocs`.
+7. Configure the organization contact details in `config/site.php` if needed.
+8. Ensure Apache can create/write `C:\xampp\cms_private_uploads`. Files are stored there, outside `htdocs`.
 9. Open `http://localhost/cms/` in a browser.
 
 ## Upgrade an Existing Installation
@@ -63,23 +63,10 @@ Demo complainant accounts (all use `Demo@123`):
 1. Create a MySQL database with the hosting provider and note its host, database name, username and password.
 2. Import `database/cms.sql` into a new/empty database. This script drops and recreates tables, so do not import it over data you need to keep.
 3. Demo data is for testing only. Do not import `database/demo_data.sql` on a production site. Change or remove the default admin account before launch.
-4. Update the database settings in `config/connection.php` and the university contact settings in `config/site.php`.
-5. Ensure PHP has PDO MySQL and `fileinfo` enabled. Configure a writable private upload directory outside the public document root; if the host does not allow creating it one directory above the site, update `complaintUploadDirectory()` in `includes/functions.php` to use an approved private path.
-6. Upload the application files to the site's web root and verify HTTPS, login, uploads and private attachment downloads.
+4. Update the database settings in `config/connection.php` and the organization contact settings in `config/site.php`.
+5. Ensure PHP has PDO MySQL and `fileinfo` enabled. Configure a writable private upload directory outside the public document root.
+6. Upload the application files to the site's web root and verify login, uploads and private attachment downloads.
 
 ## Database Tables
 
 `users`, `categories`, `complaints`, `responses`, `announcements` and `login_attempts`. See `database/cms.sql` for the schema and `database/demo_data.sql` for local sample records.
-
-## Project Layout
-
-```
-config/      database and site settings
-includes/    layout, helpers, session and access checks
-auth/        registration, login and logout
-user/        complainant dashboard and complaint workflows
-account/     user profile
-admin/       dashboard, complaints, users and announcements
-database/    schema and demo data
-assets/      CSS and JavaScript
-```

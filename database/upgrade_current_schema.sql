@@ -1,4 +1,4 @@
--- Upgrade an existing Voice Desk database without dropping user data.
+-- Upgrade an existing Complaint Management System database without dropping user data.
 -- Import cms.sql only for a new/empty database; use this file for an existing install.
 
 ALTER TABLE users
