@@ -442,6 +442,7 @@ h1, h2, h3, label, .rating-fieldset legend { color: var(--text); }
 .btn-outline-light { background: var(--surface); border-color: var(--line); color: var(--text); }
 .btn-outline-light:hover { background: var(--panel); }
 .site-header .btn-light { background: var(--button); border-color: var(--button); color: #ffffff; }
+.site-header .nav-links a.btn-light { color: #ffffff; }
 .site-header .btn-light:hover { background: var(--button-hover); border-color: var(--button-hover); }
 .hero, .page-top, .auth-side, .section-dark, .admissions-band, .contact-section,
 .profile-banner, .stat-dark, .status-note, .progress-tracker li.current {
